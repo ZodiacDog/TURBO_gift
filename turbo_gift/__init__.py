@@ -22,7 +22,7 @@ Quick Start:
 License: MIT
 """
 
-from core.engine import (
+from .core.engine import (
     # Core classes
     TurboEngine,
     TurboConfig,
@@ -54,12 +54,12 @@ from core.engine import (
 
 # Try to import optional integrations
 try:
-    from core.engine import TurboTensor
+    from .core.engine import TurboTensor
 except ImportError:
     TurboTensor = None
 
 try:
-    from core.engine import TurboTFTensor
+    from .core.engine import TurboTFTensor
 except ImportError:
     TurboTFTensor = None
 

@@ -19,7 +19,6 @@ License: MIT
 Author: M.L. McKnight / ML Innovations
 """
 
-import sys
 import os
 import time
 import gc
@@ -28,12 +27,10 @@ import warnings
 from typing import List, Dict, Tuple
 
 # Add parent directory for imports
-sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-
 import numpy as np
 from numpy.testing import assert_array_almost_equal, assert_allclose
 
-from core.engine import (  # type: ignore
+from turbo_gift.core.engine import (
     TurboEngine, TurboConfig, MemoryPool, PatternFilter, DataCompactor,
     SmartScheduler, AdaptiveLearner, MathKernel,
     OptimizationLevel, PrecisionMode, PatternType, QualityClass,

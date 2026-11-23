@@ -4,7 +4,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
-[![Version](https://img.shields.io/badge/version-1.0.0-orange.svg)](https://github.com/turbo-gift)
+[![Version](https://img.shields.io/badge/version-1.0.0-orange.svg)](https://github.com/ZodiacDog/TURBO_gift)
 
 ---
 
@@ -43,16 +43,27 @@ Intuitive control panel (terminal + web) for real-time monitoring and parameter 
 
 ---
 
-## 📈 Performance Impact
+## Measured results (2026-11-23, America/Chicago)
 
-| Workload Type | Memory Reduction | Speed Improvement |
-|---------------|------------------|-------------------|
-| Dense ML Training | 30-50% | 10-25% |
-| Sparse Data Processing | 50-80% | 20-40% |
-| Inference Serving | 40-60% | 15-30% |
-| General Computation | 20-40% | 10-20% |
+The GitHub description previously claimed a **2.8× memory-pool speedup** and
+**99% compression on sparse data**. On the audit machine (Python 3.13,
+NumPy 2.x) the included test printed:
 
-*Results vary based on data characteristics and hardware.*
+| Measurement | Result |
+|---|---|
+| Sparse test array (99% zeros, FP64) | **99.8%** “savings_percent” |
+| Random FP64 array compacted toward FP16 | **75.0%** “savings_percent” |
+| Memory-pool acquire vs `numpy.zeros` (500×500, 100 iters) | **2.35×** (58.94 µs vs 25.12 µs) |
+
+These numbers will be re-checked after the package-layout fix (see
+`python -m pytest tests/test_turbo.py -q`). The 2.8× figure is **not** a
+universal speedup; the test only requires the pool to be faster than
+1.5× the no-pool time. “Savings percent” is mostly dtype/sparsity
+accounting, not a general 30–70% RAM cut on arbitrary ML training.
+
+The earlier README table (30–50% memory / 10–25% speed for “dense ML
+training”, etc.) was **not independently reproduced** here and has been
+removed.
 
 ---
 
@@ -62,11 +73,11 @@ Intuitive control panel (terminal + web) for real-time monitoring and parameter 
 
 ```bash
 # Clone the repository
-git clone https://github.com/ml-innovations/turbo_gift.git
-cd turbo_gift
+git clone https://github.com/ZodiacDog/TURBO_gift.git
+cd TURBO_gift
 
-# Install dependencies
-pip install numpy
+# Install the package (numpy is pulled in automatically)
+pip install -e ".[dev]"
 
 # Optional: For web dashboard
 pip install flask
@@ -210,10 +221,10 @@ Run the comprehensive test suite:
 
 ```bash
 # Run all tests
-python tests/test_turbo.py
+python -m pytest tests/test_turbo.py -q
 
 # Run with pytest (if installed)
-pytest tests/test_turbo.py -v
+python -m pytest tests/test_turbo.py -q
 
 # Run specific test category
 python -c "from tests.test_turbo import TestStress; import unittest; unittest.main(module='tests.test_turbo', defaultTest='TestStress')"
@@ -346,11 +357,11 @@ We believe that optimization should be accessible to everyone, not just those wh
 
 - **Issues**: Open a GitHub issue
 - **Discussions**: GitHub Discussions
-- **Email**: maesonsfarms@gmail.com
+- **Email**: ml.innovation.research.lab@gmail.com
 - **Phone**: 662-295-2269
 
 ---
 
 *Made with ❤️ by M.L. McKnight / ML Innovations*
-*Starkville, Mississippi, USA*
+*Pheba, Mississippi, USA*
 *2026*

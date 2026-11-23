@@ -7,15 +7,12 @@ Demonstrates REAL optimization scenarios where TURBO_gift delivers value.
 Run: python examples/basic_usage.py
 """
 
-import sys
 import os
-sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-
 import numpy as np
 import time
 import gc
 
-from core.engine import (  # type: ignore
+from turbo_gift.core.engine import (
     TurboEngine, TurboConfig, OptimizationLevel, PrecisionMode,
     turbo_optimize, get_buffer, release_buffer
 )
@@ -196,7 +193,7 @@ def main():
     
     print("\n" + "="*60)
     print("  All scenarios completed successfully!")
-    print("  TURBO_gift is ready for production use.")
+    print("  TURBO_gift example scenarios completed.")
     print("="*60 + "\n")
 
 

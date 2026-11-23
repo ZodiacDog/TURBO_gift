@@ -29,12 +29,8 @@ try:
         TurboEngine, TurboConfig, OptimizationLevel, PrecisionMode,
         QualityClass, turbo_stats, __version__
     )
-except ImportError:
-    # Fallback for running as standalone script
-    import sys
-    import os
-    sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-    from core.engine import (  # type: ignore
+except ImportError:  # running as a loose script
+    from turbo_gift.core.engine import (
         TurboEngine, TurboConfig, OptimizationLevel, PrecisionMode,
         QualityClass, turbo_stats, __version__
     )

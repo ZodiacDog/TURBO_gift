@@ -17,10 +17,7 @@ Tests:
 Run: python examples/stress_test.py
 """
 
-import sys
 import os
-sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-
 import numpy as np
 import time
 import threading
@@ -28,7 +25,7 @@ import gc
 import traceback
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
-from core.engine import (  # type: ignore
+from turbo_gift.core.engine import (
     TurboEngine, TurboConfig, MemoryPool, OptimizationLevel, PrecisionMode
 )
 

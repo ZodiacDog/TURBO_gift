@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "turbo-gift"
+version = "1.0.1"
+description = "CPU/GPU memory helpers: pooling, optional compaction, and pattern hints."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+  { name = "Michael L. McKnight", email = "ml.innovation.research.lab@gmail.com" },
+]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.20.0"]
+
+[project.optional-dependencies]
+web = ["flask>=2.0.0"]
+dev = ["pytest>=7.0"]
+
+[project.urls]
+Homepage = "https://github.com/ZodiacDog/TURBO_gift"
+Repository = "https://github.com/ZodiacDog/TURBO_gift"
+
+[tool.setuptools.packages.find]
+include = ["turbo_gift*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
