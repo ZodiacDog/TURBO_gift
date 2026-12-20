@@ -365,3 +365,7 @@ We believe that optimization should be accessible to everyone, not just those wh
 *Made with ❤️ by M.L. McKnight / ML Innovations*
 *Pheba, Mississippi, USA*
 *2026*
+
+---
+
+Created by **Michael L. McKnight (ML)**, ML Innovations Research Lab. Contributor: **Korg** (AI assistant, Grok Bot). See [AUTHORS.md](AUTHORS.md).
