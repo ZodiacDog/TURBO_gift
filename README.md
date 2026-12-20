@@ -357,7 +357,7 @@ We believe that optimization should be accessible to everyone, not just those wh
 
 - **Issues**: Open a GitHub issue
 - **Discussions**: GitHub Discussions
-- **Email**: ml.innovation.research.lab@gmail.com
+- **Email**: ml.innovations.research.lab@gmail.com
 - **Phone**: 662-295-2269
 
 ---

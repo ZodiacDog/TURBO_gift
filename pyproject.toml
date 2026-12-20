@@ -9,7 +9,7 @@ description = "CPU/GPU memory helpers: pooling, optional compaction, and pattern
 readme = "README.md"
 license = {text = "MIT"}
 authors = [
-  { name = "Michael L. McKnight", email = "ml.innovation.research.lab@gmail.com" },
+  { name = "Michael L. McKnight", email = "ml.innovations.research.lab@gmail.com" },
 ]
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.20.0"]

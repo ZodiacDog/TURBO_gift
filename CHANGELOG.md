@@ -9,6 +9,6 @@
   sparse savings, 75% random FP64→FP16 savings, 2.35× pool speedup)
   instead of an unqualified 2.8× / 30–70% table.
 - Clone URL, email, and location updated (Pheba, MS;
-  ml.innovation.research.lab@gmail.com). Added CI, AUTHORS, .gitignore.
+  ml.innovations.research.lab@gmail.com). Added CI, AUTHORS, .gitignore.
 
 Contributor: Korg (AI assistant, Grok Bot).
